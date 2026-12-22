@@ -1,13 +1,12 @@
 {
-  "versionCode": 29,
-  "versionName": "0.8.1",
-  "apkUrl": "https://raw.githubusercontent.com/zjy321123/mobile-studio/release-assets/Mobile-Studio-0.8.1.apk",
-  "sha256": "8c39af3fb3ca756ddc9dee0d730b31ad383c6f865d3467a0b5bee4e5c5ac74c0",
+  "versionCode": 30,
+  "versionName": "0.9.0",
+  "apkUrl": "https://raw.githubusercontent.com/zjy321123/mobile-studio/release-assets/Mobile-Studio-0.9.0.apk",
+  "sha256": "91c8c72272582f4c4c8acd801b78b8f9eec6879b8a071bfb0b2f693c86f66358",
   "changelog": [
-    "首页新增六个离线工具，支持横屏和竖屏。",
-    "进制计算支持 64 位整数、位面板与循环移位。ASCII 表可搜索、筛选和复制。",
-    "RGB、RGBA、HEX 颜色互转，支持预览和历史记录。",
-    "电阻分压支持负载分析、反求电阻与标准阻值推荐。",
-    "CRC 提供 24 个预设和自定义参数，LRC 支持末字节校验。"
+    "新增 TCP 客户端，支持自动重连和自定义 HEX 心跳。",
+    "新增 TCP 服务端，支持多客户端、定向发送和群发。指定客户端离线后需重新选择目标。",
+    "新增 UDP 单播、广播、组播和回复最后来源。",
+    "网络收发可切换到 16 通道波形，支持来源选择、信号发生器和控件。"
   ]
 }
