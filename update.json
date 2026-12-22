@@ -1,12 +1,13 @@
 {
-  "versionCode": 28,
-  "versionName": "0.8.0",
-  "apkUrl": "https://raw.githubusercontent.com/zjy321123/mobile-studio/release-assets/Mobile-Studio-0.8.0.apk",
-  "sha256": "77cb175a02d2d6d34260b3451b5d16973278be4ae45255a37880e3454df78de2",
+  "versionCode": 29,
+  "versionName": "0.8.1",
+  "apkUrl": "https://raw.githubusercontent.com/zjy321123/mobile-studio/release-assets/Mobile-Studio-0.8.1.apk",
+  "sha256": "8c39af3fb3ca756ddc9dee0d730b31ad383c6f865d3467a0b5bee4e5c5ac74c0",
   "changelog": [
-    "新增启动时后台检查更新，可在首页齿轮中关闭。",
-    "首页可手动检查更新，查看更新内容、忽略当前版本或取消下载。",
-    "下载后校验 SHA-256、应用包名、版本和签名，再打开 Android 系统安装界面。",
-    "设备连接期间推迟自动提示，避免打断调试。"
+    "首页新增六个离线工具，支持横屏和竖屏。",
+    "进制计算支持 64 位整数、位面板与循环移位。ASCII 表可搜索、筛选和复制。",
+    "RGB、RGBA、HEX 颜色互转，支持预览和历史记录。",
+    "电阻分压支持负载分析、反求电阻与标准阻值推荐。",
+    "CRC 提供 24 个预设和自定义参数，LRC 支持末字节校验。"
   ]
 }
