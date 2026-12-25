@@ -1,12 +1,12 @@
 {
-  "versionCode": 30,
-  "versionName": "0.9.0",
-  "apkUrl": "https://raw.githubusercontent.com/zjy321123/mobile-studio/release-assets/Mobile-Studio-0.9.0.apk",
-  "sha256": "91c8c72272582f4c4c8acd801b78b8f9eec6879b8a071bfb0b2f693c86f66358",
+  "versionCode": 31,
+  "versionName": "0.10.0",
+  "apkUrl": "https://raw.githubusercontent.com/zjy321123/mobile-studio/release-assets/Mobile-Studio-0.10.0.apk",
+  "sha256": "f3d9e62ba6669855912592972cd11ea4d513141f4b17f6a813cdd39fb6394d0a",
   "changelog": [
-    "新增 TCP 客户端，支持自动重连和自定义 HEX 心跳。",
-    "新增 TCP 服务端，支持多客户端、定向发送和群发。指定客户端离线后需重新选择目标。",
-    "新增 UDP 单播、广播、组播和回复最后来源。",
-    "网络收发可切换到 16 通道波形，支持来源选择、信号发生器和控件。"
+    "首页新增蓝牙调试专区，支持经典蓝牙 SPP 和 BLE 扫描、连接、配对及断线重连。",
+    "支持 GATT 服务发现、特征与描述符读写、通知和指示订阅、MTU 分包和常用透传模板。",
+    "蓝牙波形复用 16 通道显示、信号发生器和控件。BLE 模拟从机暂为规划入口。",
+    "首次授权后请再次扫描。蓝牙功能为测试版，尚未完成真机互通验证。"
   ]
 }
